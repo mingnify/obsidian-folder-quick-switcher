@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+dist/
+build/
+coverage/
+
+*.log
+*.map
+
+.env
+.env.*
+
+.obsidian/
