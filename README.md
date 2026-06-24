@@ -53,7 +53,7 @@ If you use the Obsidian BRAT plugin:
 
 1. Open **Settings -> Hotkeys**.
 2. Search for **Open folder quick switcher**.
-3. Bind any shortcut you like.
+3. Bind any shortcut you like, for example `⌘ + ⌥ + O` (macOS) or `Ctrl + Alt + O` (Windows/Linux).
 4. Press the shortcut.
 5. Type a folder name or path.
 6. Select a result to reveal that folder in the file explorer.
