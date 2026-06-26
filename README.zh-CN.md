@@ -28,6 +28,8 @@ English: [README.md](README.md)
 <你的仓库>/.obsidian/plugins/folder-quick-switcher/
 ```
 
+注意：GitHub 仓库名是 `obsidian-folder-quick-switcher`，但 Obsidian 插件目录必须命名为 `folder-quick-switcher`，和 `manifest.json` 里的 `id` 保持一致。
+
 插件目录中应该包含：
 
 ```text

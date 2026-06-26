@@ -28,6 +28,8 @@ Folder Quick Switcher is an Obsidian plugin for quickly searching and revealing 
 <your-vault>/.obsidian/plugins/folder-quick-switcher/
 ```
 
+Note: the GitHub repository is named `obsidian-folder-quick-switcher`, but the Obsidian plugin folder must be named `folder-quick-switcher`, matching the `id` value in `manifest.json`.
+
 The plugin folder should contain:
 
 ```text
